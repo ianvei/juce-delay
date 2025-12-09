@@ -1,5 +1,17 @@
-# Prerequisites
-*.d
+# JUCE Build Directories
+Builds/
+build/
+cmake-build-*/
+
+# JUCE Generated Code
+JuceLibraryCode/
+
+# Plugin Binaries
+*.vst
+*.vst3
+*.component
+*.aaxplugin
+*.dpm
 
 # Compiled Object files
 *.slo
@@ -11,20 +23,10 @@
 *.gch
 *.pch
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
 # Compiled Dynamic libraries
 *.so
 *.dylib
 *.dll
-
-# Fortran module files
-*.mod
-*.smod
 
 # Compiled Static libraries
 *.lai
@@ -37,5 +39,62 @@
 *.out
 *.app
 
-# debug information files
-*.dwo
+# Debugger Files
+*.pdb
+*.ilk
+*.dSYM/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.cachefile
+*.VC.VC.opendb
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# CLion / IntelliJ IDEA
+.idea/
+cmake-build-*/
+*.iml
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.log
